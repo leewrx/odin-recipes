@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Classic Lasagna — Recipe</title>
+    <style>
+        :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.45;color:#222}
+        body{max-width:900px;margin:2rem auto;padding:1rem}
+        header{display:flex;gap:1rem;align-items:center}
+        header img{width:160px;height:120px;object-fit:cover;border-radius:6px}
+        h1{margin:0;font-size:1.6rem}
+        .meta{color:#666;font-size:0.95rem}
+        section{margin-top:1rem}
+        ul,ol{margin:0.5rem 0 0.5rem 1.25rem}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0.5rem}
+        .card{background:#fafafa;border:1px solid #eee;padding:0.6rem;border-radius:6px}
+        button.print{margin-top:.75rem;padding:.4rem .6rem;background:#0b5fff;color:#fff;border:none;border-radius:4px;cursor:pointer}
+        @media (prefers-color-scheme:dark){
+            :root{color:#ddd}
+            body{background:#0b1020}
+            .card{background:#071225;border-color:#0a1b2e}
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <img src="lasagna.jpg" alt="Baked lasagna in a baking dish" />
+            <div>
+                <h1>Classic Lasagna</h1>
+                <div class="meta">A layered Italian-style lasagna with rich meat sauce and creamy béchamel. Serves 6–8.</div>
+                <button class="print" onclick="window.print()">Print Recipe</button>
+            </div>
+        </header>
+
+        <section class="grid" aria-label="Recipe details">
+            <div class="card">
+                <strong>Prep</strong>
+                <div>30 min</div>
+            </div>
+            <div class="card">
+                <strong>Cook</strong>
+                <div>1 hr</div>
+            </div>
+            <div class="card">
+                <strong>Total</strong>
+                <div>1 hr 30 min</div>
+            </div>
+            <div class="card">
+                <strong>Servings</strong>
+                <div>6–8</div>
+            </div>
+        </section>
+
+        <section aria-labelledby="ingredients">
+            <h2 id="ingredients">Ingredients</h2>
+            <ul>
+                <li>12 lasagna noodles (or enough for 3 layers)</li>
+                <li>1 lb (450 g) ground beef</li>
+                <li>1 onion, finely chopped</li>
+                <li>2 cloves garlic, minced</li>
+                <li>24 oz (700 g) crushed tomatoes</li>
+                <li>2 tbsp tomato paste</li>
+                <li>1 tsp dried oregano, salt and pepper to taste</li>
+                <li>2 cups ricotta or béchamel</li>
+                <li>2 cups shredded mozzarella</li>
+                <li>1/2 cup grated Parmesan</li>
+                <li>Olive oil for sautéing</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="directions">
+            <h2 id="directions">Directions</h2>
+            <ol>
+                <li>Preheat oven to 375°F (190°C). Cook noodles according to package directions; drain and set aside.</li>
+                <li>In a large skillet, heat 1 tbsp olive oil. Sauté onion until translucent, add garlic for 30s. Add ground beef and cook until browned; drain excess fat.</li>
+                <li>Stir in crushed tomatoes, tomato paste, oregano, salt and pepper. Simmer 10–15 minutes until slightly thickened.</li>
+                <li>Spread a thin layer of sauce in a 9×13" baking dish. Layer noodles, sauce, dollops of ricotta (or béchamel), and a sprinkle of mozzarella. Repeat for 3 layers, finishing with sauce and remaining mozzarella and Parmesan on top.</li>
+                <li>Cover with foil and bake 25 minutes. Remove foil and bake another 15–20 minutes until cheese is golden and bubbly. Let rest 10–15 minutes before slicing.</li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="notes">
+            <h2 id="notes">Notes</h2>
+            <ul>
+                <li>Make-ahead: Assemble and refrigerate up to 24 hours, or freeze for longer storage.</li>
+                <li>Vegetarian: Swap meat for sautéed mushrooms and zucchini, or use lentils.</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
